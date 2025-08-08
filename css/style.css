@@ -1,0 +1,47 @@
+header {
+    background-color: #f8f9fa;
+    padding: 40px 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+
+    & ul {
+        display: flex;
+        gap: 20px;
+    }
+}
+
+.contenido {
+    display: flex;
+    gap: 100px;
+    justify-content: space-between;
+
+    article{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+        h1{
+            font-size: 70px;
+        }
+
+        a{
+            color: rgb(234, 234, 234);
+            background-color: #4a4a4a;
+            padding: 10px 20px;
+            border-radius: 5px;
+            width: fit-content;
+        }
+    }
+}
+
+.contacto {
+    padding: 0 20px;
+    border-left: 2px solid black;
+    display: flex;
+}
